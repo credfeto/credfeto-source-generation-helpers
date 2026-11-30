@@ -60,7 +60,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.5] - 2026-09-15
 ### Fixed
-- Test project - Corrected xunit v3 test host package reference (xunit.v3.aot.mtp-v2) and IncludeAssets metadata so the build check passes
+- Test project - Corrected xunit v3 test host package (xunit.v3.aot.mtp-v2) and IncludeAssets metadata
 ### Changed
 - SDK - Updated DotNet SDK to 10.0.401
 - Dependencies - Updated CSharpIsNullAnalyzer to 0.2.19
@@ -83,7 +83,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [0.0.3] - 2026-07-31
 ### Added
-- Add Credfeto.SourceGeneration.Helpers library: shared Roslyn source-generator building blocks (code emission, diagnostic rule helpers, generic Roslyn extensions) for reuse across Credfeto source generators.
+- Add Credfeto.SourceGeneration.Helpers library: shared Roslyn source-generator building blocks.
 
 ## [0.0.2] - 2026-07-16
 ### Changed
