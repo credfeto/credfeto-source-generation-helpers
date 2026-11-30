@@ -15,7 +15,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Changed
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.37.0.15768
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.32.2718
-- Dependencies - Updated Meziantou.Analyzer to 3.0.342
+- Dependencies - Updated Meziantou.Analyzer to 3.0.343
 ### Deprecated
 ### Removed
 ### Deployment Changes
