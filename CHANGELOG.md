@@ -13,12 +13,6 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated FunFair.CodeAnalysis to 7.2.32.2718
-- Dependencies - Updated SonarAnalyzer.CSharp to 10.38.0.16364
-- Dependencies - Updated xunit.analyzers to 2.4.0
-- Dependencies - Updated xunit.v3 to 4.0.4
-- Dependencies - Updated Meziantou.Analyzer to 3.0.346
-- SDK - Updated DotNet SDK to 11.0.101
 ### Deprecated
 ### Removed
 ### Deployment Changes
@@ -26,6 +20,15 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 <!--
 Releases that have at least been deployed to staging, BUT NOT necessarily released to live.  Changes should be moved from [Unreleased] into here as they are merged into the appropriate release branch
 -->
+
+## [0.0.9] - 2026-12-09
+### Changed
+- Dependencies - Updated FunFair.CodeAnalysis to 7.2.32.2718
+- Dependencies - Updated SonarAnalyzer.CSharp to 10.38.0.16364
+- Dependencies - Updated xunit.analyzers to 2.4.0
+- Dependencies - Updated xunit.v3 to 4.0.4
+- Dependencies - Updated Meziantou.Analyzer to 3.0.346
+- SDK - Updated DotNet SDK to 11.0.101
 
 ## [0.0.8] - 2026-11-15
 ### Changed
