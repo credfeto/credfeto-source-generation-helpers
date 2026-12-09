@@ -18,6 +18,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated xunit.analyzers to 2.4.0
 - Dependencies - Updated xunit.v3 to 4.0.4
 - Dependencies - Updated Meziantou.Analyzer to 3.0.346
+- SDK - Updated DotNet SDK to 11.0.101
 ### Deprecated
 ### Removed
 ### Deployment Changes
