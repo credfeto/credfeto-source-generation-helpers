@@ -14,10 +14,10 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 ### Changed
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.32.2718
-- Dependencies - Updated Meziantou.Analyzer to 3.0.344
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.38.0.16364
 - Dependencies - Updated xunit.analyzers to 2.4.0
 - Dependencies - Updated xunit.v3 to 4.0.4
+- Dependencies - Updated Meziantou.Analyzer to 3.0.346
 ### Deprecated
 ### Removed
 ### Deployment Changes
