@@ -14,6 +14,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 ### Changed
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.13.4
+- Dependencies - Updated Meziantou.Analyzer to 3.0.347
 ### Deprecated
 ### Removed
 ### Deployment Changes
