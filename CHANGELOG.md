@@ -13,6 +13,16 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
+### Deprecated
+### Removed
+### Deployment Changes
+
+<!--
+Releases that have at least been deployed to staging, BUT NOT necessarily released to live.  Changes should be moved from [Unreleased] into here as they are merged into the appropriate release branch
+-->
+
+## [0.0.10] - 2026-12-15
+### Changed
 - Dependencies - Updated Microsoft.VisualStudio.Threading.Analyzers to 18.13.4
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.33.2891
 - Dependencies - Updated FunFair.Test to 6.4.8.3147
@@ -21,13 +31,6 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 - Dependencies - Updated Meziantou.Analyzer to 3.0.357
 - Dependencies - Updated Microsoft.CodeAnalysis.Analyzers to 5.13.0
 - Dependencies - Updated Microsoft.CodeAnalysis.CSharp to 5.13.0
-### Deprecated
-### Removed
-### Deployment Changes
-
-<!--
-Releases that have at least been deployed to staging, BUT NOT necessarily released to live.  Changes should be moved from [Unreleased] into here as they are merged into the appropriate release branch
--->
 
 ## [0.0.9] - 2026-12-09
 ### Changed
